@@ -16,7 +16,7 @@ HintHunt has two sides: the little hunt creator and the little hunt decoder.
 
 ## General TODOS: 
 * Get a domain
-* Get a nice feauturette website
+* Get a nice feauturette website - which means all the graphics, logos and such
 * Think through some main usage scenarios (trip abroad - TRAVEL, exploration, love making, fornication area sharing, competitions, secret parties, secret meet-ups, etc.)
 * Check out firebase security rules
 * Get people to register - incentives? 
