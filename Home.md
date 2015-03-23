@@ -25,4 +25,7 @@ HintHunt has two sides: the little hunt creator and the little hunt decoder.
 * Global public repository of hint hunts with tags and popularity and shit - so you can embark on your own initiative on some
 * Gamification of the shit
 
+## Future (aka never) TODOS: 
+* Private Hunts? 
+
 
