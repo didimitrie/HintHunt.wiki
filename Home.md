@@ -1,5 +1,7 @@
 # HintHunt
 
+**Description:** user X creates a linked series of locations and shares it with friends 1, 2, ..., N. The next location in the series is revealed only on reaching the previous one. The end goal is unknown. 
+
 HintHunt has two sides: the little hunt creator and the little hunt decoder.
 
 ## Hunt Creator TODOS
